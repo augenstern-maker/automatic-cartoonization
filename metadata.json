@@ -1,0 +1,5 @@
+{
+  "name": "Toonify - AI Avatar Generator",
+  "description": "A minimalist tool to transform your photos into unique cartoon avatars using Gemini AI.",
+  "requestFramePermissions": []
+}
